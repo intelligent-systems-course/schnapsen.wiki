@@ -15,8 +15,9 @@ class SchnapsenGamePlayEngine(GamePlayEngine):
             trick_scorer=SchnapsenTrickScorer()
         )
 ```
-.
+
 The part which decides what goes in the hand is `SchnapsenHandGenerator`.  This will get a shuffled deck and return the hands and the deck. The code looks like this:
+
 ```python
 class SchnapsenHandGenerator(HandGenerator):
     @classmethod
@@ -27,7 +28,9 @@ class SchnapsenHandGenerator(HandGenerator):
         rest = Talon(the_cards[10:])
         return (hand1, hand2, rest)
 ```
+
 You can modify this to what you would want to have. For example, say you want all hearts for hand1 (the hand for bot1).
+
 ```python
 class ModifiedHandGenerator(HandGenerator):
     @classmethod
@@ -39,9 +42,11 @@ class ModifiedHandGenerator(HandGenerator):
         hand2 = Hand(left[0:5], max_size=5)
         rest = Talon(the_cards[5:])
         return (hand1, hand2, rest)
-``` (untested code)
+``` 
+
 Then, you can make you modified engine:
-```
+
+```python
 class ModifiedGamePlayEngine(GamePlayEngine):
     """
     A GamePlayEngine configured according to the rules of Schnapsen
