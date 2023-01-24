@@ -57,4 +57,13 @@ class ModifiedGamePlayEngine(GamePlayEngine):
             trick_scorer=SchnapsenTrickScorer()
         )
 ```
-And then use this as you normally would.
+
+And then use this as you normally would:
+
+```python
+    engine = ModifiedGamePlayEngine()
+    bot1 = RandBot(12112121)
+    bot2 = RandBot(464566)
+    winner_id, game_points, score = engine.play_game(bot1, bot2, random.Random(45))
+    print(f"Game ended. Winner is {winner_id} with {game_points} points, score {score}")
+```
