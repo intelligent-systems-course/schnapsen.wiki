@@ -8,5 +8,6 @@ from schnapsen.deck import Card
 
 a = Card.ACE_CLUBS
 scorer = SchnapsenTrickScorer()
-scorer.rank_to_points(a.rank)
+score_of_card_a = scorer.rank_to_points(a.rank)
+print (score_of_card_a)
 ```
