@@ -106,7 +106,7 @@ print(b)
 # Two level sorting
 
 Sometimes, we need to sort on two criteria, first the one, and in case of a tie, the other.
-This can be achieved thanks to the stable sorting! Let's imagine we sort a list of cards, first by their points, and then put DIAMONDS before all other suits. What we can do is first sort with the suit condition and then sort using the points (note that we first do the inner condition and then the outer one).
+This can be achieved thanks to the stable sorting! Let's imagine we sort a list of cards, first by their points, and then if cards have the same number of points, put DIAMONDS before all other suits. What we can do is first sort with the suit condition and then sort using the points (note that we first do the inner condition and then the outer one).
 
 ```python
 from schnapsen.deck import Suit
