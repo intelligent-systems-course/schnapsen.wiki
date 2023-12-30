@@ -155,8 +155,22 @@ print(b)
 Which is the same result we obtained above, but with only one sort operation.
 
 
+# Finding the lowest/highest element in a list
 
+To find the highest or lowest in a list, one could first sort the list and then take the first element.
+However, finding the lowest/highest can be done more efficiently (in $O(n)$ instead of $O(n\log n)$) using the min and max functions.
+These functions also support the key argument, and are stable in the sense that the first highest/lowest will be returned, and other elements which compare equal will be ignored.
 
+To find the card which gives most points, use
+
+```python
+a = [Card.ACE_CLUBS, Card.KING_DIAMONDS, Card.TEN_SPADES, Card.QUEEN_SPADES]
+b = max(a, key=lambda c: scorer.rank_to_points(c.rank))
+print (b)
+```
+```python
+Card.ACE_CLUBS
+```
 
 
 
