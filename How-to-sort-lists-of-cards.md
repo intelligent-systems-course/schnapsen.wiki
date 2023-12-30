@@ -89,7 +89,7 @@ b = sorted(a, key=lambda c: scorer.rank_to_points(c.rank))
 When using a key function, it is important to know what happens with elements that compare equal.
 For example, let's imagine we have two queens in the list. Both will have the same number of points, so which one will come first?
 
-There are two common options. The first one called unstable sorting, which means that there is no guarantee what will happen; sometimes it might be the one, sometimes the other. The second one is stable sorting; the one which was first in the original list will be first in the sorted list. Unstable sorting algorithms can be faster and use less memory(see, e.g. https://stackoverflow.com/q/810951 ), but the difference is not that large and Python's default is a stable sort.
+There are two common options. The first one is called unstable sorting, which means that there is no guarantee what will happen; sometimes it might be the one, sometimes the other. The second one is stable sorting; the one which was first in the original list will be first in the sorted list. Unstable sorting algorithms can be faster and use less memory(see, e.g. https://stackoverflow.com/q/810951 ), but the difference is not that large and Python's default is a stable sort.
 
 So, if we have two queens, and want to preserve their order, we get the following (using scorer defined above):
 
