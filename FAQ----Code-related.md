@@ -1,7 +1,8 @@
 ## Can I call "move.suit" to get the suit of a valid move?
 
-A move does not have a suit. The reason is that a move can be a regular move, a trump exchange, and also a marriage. What you can do is get the cards of a move, for example using move.cards,. This gives you a list of cards. For the individual cards, you can ask their suit using card.suit.
+A move does not have a suit. The reason is that a move can be a regular move, a trump exchange, and also a marriage. What you can do is get the cards of a move, for example using move.cards. This gives you a list of cards. For the individual cards, you can ask their suit using card.suit.
 
+You can use `move.cards[0].suit` to find out the suit of a specific card of your move (the first in the list because: [0]).
 
 ## How can you compare the scores if they are objects and have only the string representation?
 
@@ -50,13 +51,11 @@ See [How to get a score of a card](https://github.com/intelligent-systems-course
 ## How can I get the suit of a card?
 If c is a card, its suit is c.suit.
 
-## How do you play a trump exchange or marriage?
-
 
 ## How to get the suit of the card the bot played in the previous turn?
 You can at the end of the turn remember which card you played. Next turn you can then look at it.
 
-## Do we need to create an extra tournament.py file + code?
+## Do I need to create an extra tournament.py file + code?
 Not necessarily, depends what you want to do. You can also modify the functions on cli.py and server.py that are within the executables directory.
 
 ## How can you compare the scores if they are objects and have only the string representation?
@@ -65,3 +64,5 @@ The scores themselves are integers. The cards are objects. You can get their sco
 ## Can I use jupyter notebook for the assignment? 
 Yes and no. Yes, it is in theory possible to use it. However, it is strongly recommened to use an IDE like VS code to work on this project for various reasons. Also, be reminded that you have to hand in the final assignment as a .py file. 
 
+## Should I differentiate if we are in Phase 1 or 2 of the game?
+That is up to you. Some bots, though, can ONLY work in the second phase of the game (alphabeta,minmmax). So keep that in mind.
