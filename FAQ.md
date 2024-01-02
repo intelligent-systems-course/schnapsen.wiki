@@ -25,12 +25,12 @@ In this game the Ace card has a score of 1 point, in comparison to a normal game
 
 **ml**
 Commands:
-  create-replay-memory-dataset
-     this will create a dataset of 10k games for your ml bot that will be stored at schnapsen/ML_replay_memories.
-  train-model
-     allows you to train your bot; creates folder ML_models, with python file simple_model.
-  try-bot-game
-     play a game with your ml bot; to execute this command it requires the dataset and a trained model. 
+create-replay-memory-dataset
+this will create a dataset of 10k games for your ml bot that will be stored at schnapsen/ML_replay_memories.
+train-model
+allows you to train your bot; creates folder ML_models, with python file simple_model.
+try-bot-game
+play a game with your ml bot; to execute this command it requires the dataset and a trained model. 
 
 **notification-game**
 Plays a game with notification_example_bot against rand.
