@@ -66,3 +66,17 @@ Yes and no. Yes, it is in theory possible to use it. However, it is strongly rec
 
 ## Should I differentiate if we are in Phase 1 or 2 of the game?
 That is up to you. Some bots, though, can ONLY work in the second phase of the game (alphabeta,minmmax). So keep that in mind.
+
+## When my bot wins, I get the message "winner is <schnapsen.bots.bully.BullyBot object at 0x... > instead of just "BullyBot" how can I fix this?
+What is printed is the string representation of the bot. You can get a nicer representation by implementing the `__str__` method on your bot. This method should return a str. So, it would be something like:
+```
+def __str__(self):
+    return self.name
+```
+Or you can add something like `self.name = 'BullyBot'` into your bully bot class, and then use change the `print(f"Winner is: {winner}, with {points} points!")` into `print(f"Winner is: {winner.name}, with {points} points!")`
+
+## How can I check whether the stock in the game is exhausted?
+There is a get phase method somewhere in the game.py file. Once the talon is exhausted the game is in phase 2.
+
+
+01/14/2023 - 9:55pm
