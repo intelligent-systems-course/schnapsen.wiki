@@ -6,7 +6,7 @@ A move does not have a suit. The reason is that a move can be a regular move, a 
 ## How can you compare the scores if they are objects and have only the string representation?
 
 The scores themselves are integers. The cards are objects. You can get their score:
-'''sh
+'''python
 from schnapsen.game import SchnapsenTrickScorer
 from schnapsen.deck import Card
 
