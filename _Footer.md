@@ -1,1 +1,1 @@
-footer foo
+Project Intelligent Systems 2023-2024
