@@ -14,3 +14,33 @@ s = SchnapsenTrickScorer()
 points = s.rank_to_points(Card.QUEEN_CLUBS.rank)
 print(points)
 ```
+
+## What is the meaning of the different games I can play when running executables/cli.py?
+
+**game-24**
+will play a game with 24 cards by adding card 9.
+
+**game-ace-one**
+In this game the Ace card has a score of 1 point, in comparison to a normal game where the points of an Ace are 11.
+
+**ml**
+Commands:
+  create-replay-memory-dataset
+     this will create a dataset of 10k games for your ml bot that will be stored at schnapsen/ML_replay_memories.
+  train-model
+     allows you to train your bot; creates folder ML_models, with python file simple_model.
+  try-bot-game
+     play a game with your ml bot; to execute this command it requires the dataset and a trained model. 
+
+**notification-game**
+Plays a game with notification_example_bot against rand.
+
+**random-game**
+Will show how many games rand won against rand.
+
+**rdeep-game**
+Will show how many games rdeep won against rand.
+
+**try-example-bot-game**
+Plays a game between the example bot and rand.
+
