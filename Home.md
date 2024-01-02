@@ -1,4 +1,4 @@
-# Welcome to the schnapsen wiki!
+# Welcome to the Schnapsen Wiki for Project Intelligent Systems 2023-2024!
 
 Welcome to the Wiki for the Schnapsen Platform of the Project Intelligent Systems 2023-2024. This Wiki serves as a central repository for all information, queries, and guidance related to the Schnapsen card game and its associated platform.
 
