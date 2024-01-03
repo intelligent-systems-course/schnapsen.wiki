@@ -1,7 +1,6 @@
 * [Home](https://github.com/intelligent-systems-course/schnapsen/wiki/home)
 * [Getting started](https://github.com/intelligent-systems-course/schnapsen/wiki/getting-started)
 * [How it works](https://github.com/intelligent-systems-course/schnapsen/wiki/how-it-works)
-* [How to use](https://github.com/intelligent-systems-course/schnapsen/wiki/how-to-use)
 * [Common errors](https://github.com/intelligent-systems-course/schnapsen/wiki/common-errors)
 * [Schnapsen GPT](https://github.com/intelligent-systems-course/schnapsen/wiki/Schnapsen-GPT)
 * [FAQ](https://github.com/intelligent-systems-course/schnapsen/wiki/FAQ)
