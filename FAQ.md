@@ -68,12 +68,14 @@ Yes and no. Yes, it is in theory possible to use it. However, it is strongly rec
 That is up to you. Some bots, though, can ONLY work in the second phase of the game (alphabeta,minmmax). So keep that in mind.
 
 ## When my bot wins, I get the message "winner is <schnapsen.bots.bully.BullyBot object at 0x... > instead of just "BullyBot" how can I fix this?
-What is printed is the string representation of the bot. You can get a nicer representation by implementing the `__str__` method on your bot. This method should return a str. So, it would be something like:
+What is printed is the string representation of the bot, which is shown if you do not specify a name for your bot.
+You can specify a name for you bot by providing it in the constructor. In your bot, make sure to call the parent constructor like this:
+
+```python
+class YourBot(Bot):
+    def __init__(self) -> None:
+        super().__init__("preferred name for this bot")
 ```
-def __str__(self):
-    return self.name
-```
-Or you can add something like `self.name = 'BullyBot'` into your bully bot class, and then use change the `print(f"Winner is: {winner}, with {points} points!")` into `print(f"Winner is: {winner.name}, with {points} points!")`
 
 ## How can I check whether the stock in the game is exhausted?
 There is a get phase method somewhere in the game.py file. Once the talon is exhausted the game is in phase 2.
