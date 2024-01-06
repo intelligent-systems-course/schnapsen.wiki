@@ -78,7 +78,23 @@ class YourBot(Bot):
 ```
 
 ## How can I check whether the stock in the game is exhausted?
-There is a get phase method somewhere in the game.py file. Once the talon is exhausted the game is in phase 2.
+
+Two ways. Check whether the talon is empty explicitly:
+
+```python
+# in get_move
+    if perspective.get_talon_size() == 0:
+        pass
+```
+
+Or check whether the game is in phase two
+
+```python
+from schnapsen.game import GamePhase
+
+# in get_move:
+    if perspective.get_phase() == GamePhase.TWO:
+        pass
+```
 
 
-01/14/2023 - 9:55pm
