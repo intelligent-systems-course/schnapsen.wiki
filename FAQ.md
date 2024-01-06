@@ -4,7 +4,7 @@ A move does not have a suit. The reason is that a move can be a regular move, a 
 
 You can use `move.cards[0].suit` to find out the suit of a specific card of your move (the first in the list because: [0]).
 
-## How can you compare the scores if they are objects and have only the string representation?
+## How can you compare the scores of cards if they are objects and have only the string representation?
 
 The scores themselves are integers. The cards are objects. You can get their score:
 ```python
