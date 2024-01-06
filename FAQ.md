@@ -77,7 +77,7 @@ class YourBot(Bot):
         super().__init__("preferred name for this bot")
 ```
 
-## How can I check whether the stock in the game is exhausted?
+## How can I check whether the stock in the game is exhausted? How to check whether the talon is empty?
 
 Two ways. Check whether the talon is empty explicitly:
 
