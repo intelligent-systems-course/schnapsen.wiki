@@ -1,4 +1,4 @@
-# Welcome to the Schnapsen Wiki for Project Intelligent Systems 2023-2024!
+# Welcome to the Schnapsen Wiki for Project Intelligent Systems!
 
 Welcome to the Wiki for the Schnapsen Platform of the Project Intelligent Systems 2023-2024. This Wiki serves as a central repository for all information, queries, and guidance related to the Schnapsen card game and its associated platform.
 
@@ -11,7 +11,7 @@ Welcome to the Wiki for the Schnapsen Platform of the Project Intelligent System
 Our enhanced Schnapsen platform is designed to provide an engaging and interactive learning experience for the card game Schnapsen. It's an essential tool for students participating in the Project Intelligent Systems course, offering both a Command Line Interface (CLI) and a Graphical User Interface (GUI) to explore and understand the game's dynamics.
 
 ## Getting Started
-For newcomers, it's essential to first acquaint yourself with the Schnapsen game. The Wiki includes a direct link to a webpage that explains the game's concept in detail. Following this, the Wiki guides you through the technical setup, including Python version requirements (Python 3.9) and the installation process, ensuring you have all necessary tools and dependencies installed.
+For newcomers, it's essential to first acquaint yourself with the Schnapsen game. The Wiki includes a direct link to a webpage that explains the game's concept in detail. Following this, the Wiki guides you through the technical setup, including Python version requirements (Python 3.10) and the installation process, ensuring you have all necessary tools and dependencies installed.
 [Get started!](https://github.com/intelligent-systems-course/schnapsen/wiki/getting-started)
 
 ## Running the Platform
