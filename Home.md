@@ -4,8 +4,8 @@ Welcome to the Wiki for the Schnapsen Platform of the Project Intelligent System
 
 ## Top questions
 1. [How to create a new bot and play with it?](https://github.com/intelligent-systems-course/schnapsen/wiki/How-to-create-a-new-bot-and-play-with-it%3F)
-2. [How to get the score of a card](https://github.com/intelligent-systems-course/schnapsen.wiki.git)
-3. [How to create a custom hand for your bot?](https://github.com/intelligent-systems-course/schnapsen.wiki.git)
+2. [How to get the score of a card](https://github.com/intelligent-systems-course/schnapsen/wiki/How-to-get-the-score-of-a-card)
+3. [How to sort and select cards?](https://github.com/intelligent-systems-course/schnapsen/wiki/How-to-sort-lists-of-cards)
 
 ## About Schnapsen Platform
 Our enhanced Schnapsen platform is designed to provide an engaging and interactive learning experience for the card game Schnapsen. It's an essential tool for students participating in the Project Intelligent Systems course, offering both a Command Line Interface (CLI) and a Graphical User Interface (GUI) to explore and understand the game's dynamics.
