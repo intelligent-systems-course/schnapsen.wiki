@@ -19,7 +19,7 @@ Click here to [get started](https://github.com/intelligent-systems-course/schnap
 ## Bot Development
 To start with the project you have to develop your own bot, the Wiki includes a section on bot development [here](https://github.com/intelligent-systems-course/schnapsen/wiki/How-to-create-a-new-bot-and-play-with-it%3F). It points to examples and essential resources within the `src/schnapsen/bots` directory, helping you understand and develop your bots effectively.
 
-## Troubleshooting and Documentation
+## Troubleshooting
 Encountering issues? The Wiki has a troubleshooting section focusing on common challenges like ensuring the correct Python version and environment setup [here](https://github.com/intelligent-systems-course/schnapsen/wiki/common-errors).
 
 
