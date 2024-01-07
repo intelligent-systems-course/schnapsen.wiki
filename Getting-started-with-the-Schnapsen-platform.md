@@ -1,8 +1,4 @@
-# Getting started
-
-This is the improved platform for the schnapsen card game. To get to know the concept of the game, please visit
-[this web page](https://www.pagat.com/marriage/schnaps.html).
-
+## Getting started
 
 To use the platform, your python version must be at least 3.10, we suggest installing conda and using an environment (see below).
 At this point, the code is not tested with python 3.13, yet.
