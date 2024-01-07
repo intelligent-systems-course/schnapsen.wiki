@@ -1,6 +1,4 @@
-# Schnapsen platform - Project Intelligent Systems
-
-## Getting started with the Schnapsen Platform
+# Getting started
 
 This is the improved platform for the schnapsen card game. To get to know the concept of the game, please visit
 [this web page](https://www.pagat.com/marriage/schnaps.html).
