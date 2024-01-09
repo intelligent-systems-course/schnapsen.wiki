@@ -1,1 +1,1 @@
-Project Intelligent Systems 2023-2024
+Project Intelligent Systems - Vrije Universiteit Amsterdam
