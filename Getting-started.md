@@ -8,6 +8,8 @@ To start with the very first assignment (See step 2), you should already have th
 ### Step 2: Individual Coding Assignment
 It is time to start coding! The first assignment of this course can be found on Canvas and it will help you to get acquainted with the Schnapsen platform. In this assignment you will implement the logic of a deterministic heuristic bot to play the card game. Click the link to get started with the [Individual Coding Assignment](https://canvas.vu.nl/courses/71018/assignments/315156).
 
+You need this [documentation web page](https://intelligent-systems-course.github.io/schnapsen/) to start writing your code for the assignment.
+
 
 ### Step 3: Creating Your First Bot
 Have you finished the first assignment? Perfect! Now you can start writing the code for your own bot. It may seem a difficult task at first glance, but it is actually very easy if you follow the steps from this Wiki. 
