@@ -30,4 +30,4 @@ Here are some useful guides and tutorials to help you get started:
 7. **[How to create a new bot and play with it](https://github.com/intelligent-systems-course/schnapsen/wiki/How-to-create-a-new-bot-and-play-with-it%3F)**  
    This guide walks you through the process of building a new bot and setting up gameplay for testing and refinement.  
 
-8. 
+8. **[How to play a game with a custimized hand](https://github.com/intelligent-systems-course/schnapsen/wiki/How-to-play-a-game-with-a-custimized-hand?)**  
