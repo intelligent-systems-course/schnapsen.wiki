@@ -1,118 +1,42 @@
-## Getting started
+# Getting Started
 
-To use the platform, your python version must be at least 3.10, we suggest installing conda and using an environment (see below).
-At this point, the code is not tested with python 3.13, yet.
+This guide provides a detailed, step-by-step explanation of how to use the Schnapsen platform. Please ensure your Python version is at least **3.10** before proceeding. We recommend using **Conda** to manage a virtual environment for this project (see instructions below). 
 
-To get started, clone the repository, go into the folder and install the schnapsen package and its dependencies in editable mode by running:
+> **Note:** The platform has not yet been tested with Python 3.13.
 
+---
+
+## 1. Cloning the Repository
+
+The first step is to clone the repository. You can do this either by following the instructions below or by referring to GitHub’s official [Cloning a Repository guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
+
+### Steps to Clone:
+1. Navigate to the main page of the repository on GitHub.
+2. Locate and click the **<> Code** button above the file list.
+3. Select **Download ZIP** to save the repository to your computer.
+4. Decompress (extract) the downloaded ZIP file.
+5. Open the extracted folder in an **Integrated Development Environment (IDE)** such as **VSCode** or **PyCharm**.
+
+---
+
+## 2. Setting Up an Environment
+
+Next, you need to create a virtual environment for the project. Virtual environments help isolate dependencies to avoid conflicts with other projects. We recommend using **Conda** to manage environments.
+
+### To set up the environment:
+1. Open the terminal in your IDE and navigate to the folder where the repository was extracted.
+2. Create a new Conda environment with Python 3.10 by running the following command:
+
+   ```bash
+   conda create --name project_is python=3.10
+3. Once the environment is created, activate it using:
+   ```sh
+   conda activate project_is
+   ```
+##  3. Getting the platform
+With the environment activated, install the Schnapsen package along with its dependencies in editable mode. To do this, run the following command in the terminal:
 ```sh
 pip install -e .
 ```
-
-To run the tests, run:
-
-```sh
-pip install -e '.[test]'  # on Linux / MacOS
-pip install -e ".[test]"  # on Windows
-
-pytest ./tests
-```
-
-If the above fails, try deactivating your environment and activating it again.
-Then retry installing the dependencies.
-
-## Running the CLI
-
-After intalling, you can try the provided command line interface examples.
-Most examples are bots playing against each other; read the code for details.
-
-To run the CLI, run:
-
-```sh
-python executables/cli.py
-```
-This will list the available commands.
-
-For example, if you want try a RandBot play against another RandBot, type
-`python executables/cli.py random-game`.
-
-
-## Running the GUI
-
-The graphical user interface (GUI) lets you play visually against a bot (e.g., You vs. RandBot).
-
-To start the GUI, run:
-
-```sh
-python executables/server.py
-```
-
-Now, open your webbrowser and type in the server address (i.e., http://127.0.0.1:8080). 
-By default, you are playing against RandBot. You can modify the code in executables/server.py to play against other bots.
-
-## Implementing more bots
-
-You will find bot examples in the [`src/schnapsen/bots`](./src/schnapsen/bots) folder.
-You can look at the example_bot.py file for various methods provided to your bot.
-
-The documentation for the platform is hosted at https://intelligent-systems-course.github.io/schnapsen/
-
-
 ## Troubleshooting
-
-### Getting the right python ###
-
-The first hurdle in getting the platform to run is getting the right python version on your system.
-An easy way to get that is using virtual environments. We suggest you install [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) to manage them.
-Then, you can use conda to create a new environment by running
-```sh
-conda create --name project_is python=3.10
-```
-With this environment created, you can start it
-```
-conda activate project_is
-```
-Inside this environment you can install the dependencies as instructed above.
-
-### Run the right python ###
-
-If you install conda and create an environment, you can run python by just running the `python` command.
-However, often your system also provides a python version. 
-To know which python is running, use
-```sh
-which python    # on linux
-where python    # on windows (untested)
-``` 
-Now, you want to look at the output and make sure that this executable is inside the anaconda folder and not where your system stores its executables.
-
-
-
-
-<!--
-
-Most of the time, when you read Github python repo READMEs, they won't tell you how to do things in detail, but simply tell you things like run `python bar`, run `pip install foo`, etc. All of these imply that you are running things in an isolated python environment. Often times this is easily done by creating virtual environments (e.g., venv, conda, etc.), where you know exactly what `python`, `pip`, and other modules you are running. If you are not familiar with it and still want to proceed on your current machine, especially on Windows, below are some tips.
-
-1. **Be super specific with your python binary.**
-
-   Don't just run `python bar` but do more like `python3.9 bar`. If you just run `python bar`, it's hard to know which python binary file your system is running.
-
-2. **Be super specific with the modules (e.g., pip, pytest).**
-
-   Don't just run `pip install foo` but do more like `python3.9 -m pip install foo`. Again, if you just run `pip install foo`, we don't know exactly which `pip` your system will run. `python3.9 -m pip install foo` specifies that you want your `python3.9` to run the module (i.e., `-m`) `pip` to do something. The same goes for `python3.9 -m pytest ./tests`, instead of `pytest ./tests`.
-
-Things can be messy if you have multiple python3.9 versions (e.g., `python3.9.1`, `python3.9.10`, etc.). Things can get even more messy when your python binary can't be run as `python3.9` but more like `py3.9` or something. Good luck!
--->
-<!--
-
-## Documentation ##
-
-The code is documented using reStructuredText. You can either read the documentation along the code, or generate a more suer friendly version.
-A pregenerated version of the documentation can be found int he doc folder. It can be regenerated by runnign the following in the root of the repository.
-
-```bash
-pip install pdoc
-pdoc --html src/schnapsen executables/ -o doc/
-```
-
-if above doesn't work, try pdoc3, instead of pdoc
->
+If you encounter issues related to getting started with the Schnapsen platform or are receiving errors, please refer to the [Common Errors and Solutions for Starting Schnapsen Platform ](https://github.com/intelligent-systems-course/schnapsen/wiki/ModuleNotFoundError) page for assistance.
