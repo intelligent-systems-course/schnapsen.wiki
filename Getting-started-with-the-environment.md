@@ -1,37 +1,41 @@
-#  remaning ones from getting started the enviroment
-## Running the CLI
+# Getting Started with the Environment
 
-After intalling, you can try the provided command line interface examples.
-Most examples are bots playing against each other; read the code for details.
+This page provides a comprehensive guide to setting up and running the project, including instructions for using the Command Line Interface (CLI), Graphical User Interface (GUI), and implementing custom bots. Additionally, troubleshooting steps for Python environments and installation are also covered.
 
-To run the CLI, run:
+---
+
+## 1. Running the Command Line Interface (CLI)
+
+Once you've installed the required dependencies, you can interact with the project using the Command Line Interface (CLI). The CLI is useful for testing the bots and running automated games between them.
+
+### To run the CLI, execute the following command:
 
 ```sh
 python executables/cli.py
 ```
-This will list the available commands.
 
-For example, if you want try a RandBot play against another RandBot, type
-`python executables/cli.py random-game`.
-
-
-## Running the GUI
-
-The graphical user interface (GUI) lets you play visually against a bot (e.g., You vs. RandBot).
-
-To start the GUI, run:
+This will list all the available commands you can use in the CLI. For example, if you'd like to try a game where two bots (e.g., RandBot) play against each other, run:
 
 ```sh
-python executables/server.py
+python executables/cli.py random-game`.
 ```
+The random-game command will initiate a game where two bots (random ) play against each other.
 
-Now, open your webbrowser and type in the server address (i.e., http://127.0.0.1:8080). 
-By default, you are playing against RandBot. You can modify the code in executables/server.py to play against other bots.
+## 2.  Running the Graphical User Interface (GUI)
+
+The project also includes a graphical user interface (GUI) that lets you play visually against a bot. This is ideal if you prefer a more interactive experience compared to the CLI.
+To start the GUI, follow these steps:
+   1. Run the server using the following command:
+      ```sh
+      python executables/server.py
+      ```
+   2. Open a web browser and navigate to http://127.0.0.1:8080. This will load the GUI, where you can play against the default bot, RandBot.
+   3. You can modify the code in executables/server.py to choose different bots if you'd like to play against one other than RandBot.
+
 
 ## Implementing more bots
 
-You will find bot examples in the [`src/schnapsen/bots`](./src/schnapsen/bots) folder.
-You can look at the example_bot.py file for various methods provided to your bot.
+The project comes with several example bots, which are located in the src/schnapsen/bots directory. If you want to create your own bot or learn how the existing bots work, you can start by looking at the example_bot.py file.
 
 The documentation for the platform is hosted at https://intelligent-systems-course.github.io/schnapsen/
 
