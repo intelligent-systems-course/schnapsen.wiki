@@ -31,3 +31,8 @@ Here are some useful guides and tutorials to help you get started:
    This guide walks you through the process of building a new bot and setting up gameplay for testing and refinement.  
 
 8. **[How to play a game with a custimized hand](https://github.com/intelligent-systems-course/schnapsen/wiki/How-to-play-a-game-with-a-custimized-hand?)**  
+   A step-by-step guide on how to customize the hand generation logic and play a game with a modified card distribution.
+
+9. **[How_to-play-multiple-games-with-a-GUI](https://github.com/intelligent-systems-course/schnapsen/wiki/How_to-play-multiple-games-with-a-GUI.md)**
+  
+   A detailed guide to setting up and playing multiple games using a graphical user interface (GUI).
