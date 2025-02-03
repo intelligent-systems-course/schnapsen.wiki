@@ -1,5 +1,4 @@
 * [Home](https://github.com/intelligent-systems-course/schnapsen/wiki/home)
-* [Getting started](https://github.com/intelligent-systems-course/schnapsen/wiki/getting-started)
-* [How it works](https://github.com/intelligent-systems-course/schnapsen/wiki/how-it-works)
-* [Common errors](https://github.com/intelligent-systems-course/schnapsen/wiki/common-errors)
+* [Useful Implementations](https://github.com/intelligent-systems-course/schnapsen/wiki/Useful-implementation)
+*[Common Errors and Solutions for Starting Schnapsen Platform ](https://github.com/intelligent-systems-course/schnapsen/wiki/ModuleNotFoundError)
 * [FAQ](https://github.com/intelligent-systems-course/schnapsen/wiki/FAQ)
